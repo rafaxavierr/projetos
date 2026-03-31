@@ -1,0 +1,271 @@
+/* Reset e base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #ffe4e9 0%, #ffd1dc 100%);
+    color: #7a5a6e;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header delicado */
+header {
+    background: rgba(255, 245, 247, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 2.5rem 0;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 192, 203, 0.5);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #e8a4b8;
+    letter-spacing: -0.5px;
+}
+
+header h1 i {
+    color: #f7b2c2;
+    font-size: 1.8rem;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+header h1 i:hover {
+    transform: scale(1.1);
+}
+
+.subtitle {
+    color: #c28a9e;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 8px;
+}
+
+/* Grid de projetos */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 3rem 0;
+}
+
+/* Cards delicados */
+.project-card {
+    background: rgba(255, 250, 251, 0.95);
+    backdrop-filter: blur(4px);
+    border-radius: 28px;
+    padding: 1.8rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(232, 164, 184, 0.15);
+    border: 1px solid rgba(255, 192, 203, 0.4);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(232, 164, 184, 0.25);
+    border-color: rgba(247, 178, 194, 0.6);
+    background: white;
+}
+
+.card-icon {
+    font-size: 2.8rem;
+    color: #f3a6bb;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .card-icon {
+    transform: scale(1.05);
+    color: #e88aa5;
+}
+
+.project-card h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #b2778f;
+}
+
+.project-card p {
+    color: #9b6f83;
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-tags span {
+    background: #ffeef2;
+    padding: 0.3rem 0.9rem;
+    border-radius: 30px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #e8a4b8;
+    letter-spacing: 0.3px;
+}
+
+/* Botões delicados */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0.7rem 1.3rem;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    background: linear-gradient(135deg, #f8cfdd 0%, #f3b7cb 100%);
+    color: #fff5f7;
+    box-shadow: 0 2px 8px rgba(232, 164, 184, 0.3);
+}
+
+.btn:hover {
+    transform: scale(1.02);
+    background: linear-gradient(135deg, #f7c2d3 0%, #f0a9c0 100%);
+    box-shadow: 0 4px 12px rgba(232, 164, 184, 0.4);
+}
+
+.btn-disabled {
+    background: #f5e0e6;
+    color: #d9b2c2;
+    cursor: not-allowed;
+    opacity: 0.7;
+    box-shadow: none;
+}
+
+.btn-disabled:hover {
+    transform: none;
+    background: #f5e0e6;
+}
+
+/* Card pendente */
+.project-card.pending {
+    opacity: 0.85;
+    background: #fff9fb;
+    border: 1px dashed #f3b7cb;
+}
+
+.pending-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #f7b2c2;
+    color: white;
+    padding: 0.2rem 0.7rem;
+    border-radius: 30px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 6px rgba(247, 178, 194, 0.3);
+}
+
+/* Footer delicado */
+footer {
+    background: rgba(255, 245, 247, 0.9);
+    color: #c28a9e;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 192, 203, 0.5);
+    font-size: 0.85rem;
+}
+
+footer i {
+    color: #f7b2c2;
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+    
+    header h1 i {
+        font-size: 1.3rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 2rem 0;
+    }
+    
+    .project-card {
+        padding: 1.5rem;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+    
+    header {
+        padding: 1.8rem 0;
+    }
+    
+    header h1 {
+        font-size: 1.4rem;
+    }
+    
+    .project-card h2 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Animação suave ao carregar */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.project-card {
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+}
+
+.project-card:nth-child(1) { animation-delay: 0.1s; }
+.project-card:nth-child(2) { animation-delay: 0.2s; }
+.project-card:nth-child(3) { animation-delay: 0.3s; }
+.project-card:nth-child(4) { animation-delay: 0.4s; }
+.project-card:nth-child(5) { animation-delay: 0.5s; }
